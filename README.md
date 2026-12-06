@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.png" alt="Sonomania Radio — Lo mejor de tu música" width="100%">
+  <img src="assets/banner-v1.2.png" alt="Sonomania Radio — Lo mejor de tu música" width="100%">
 </p>
 
 <p align="center">
@@ -20,7 +20,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/screenshots.png" alt="App screenshots: playing live, sleep timer, ready to play" width="100%">
+  <img src="assets/screenshots-v1.2.png" alt="App screenshots: playing live, sleep timer, ready to play" width="100%">
 </p>
 
 ## Features
