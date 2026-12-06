@@ -1,40 +1,67 @@
 <p align="center">
-  <img src="icon.png" width="128" alt="Sonomania Radio icon">
+  <img src="assets/banner.png" alt="Sonomania Radio — Lo mejor de tu música" width="100%">
 </p>
 
-<h1 align="center">Sonomania Radio</h1>
-<p align="center"><em>Lo mejor de tu música</em></p>
+<p align="center">
+  <b>The official Sonomania Radio app.</b><br>
+  Your favourite hits, live 24/7. Even with the screen off.
+</p>
 
-The official app for **Sonomania Radio**. Listen to the live stream anywhere, even with your screen off.
+<p align="center">
+  <a href="https://github.com/radiosonomania/sonomania-radio/releases/latest/download/sonomania-radio.apk">
+    <img src="assets/download-android.png" alt="Download for Android (APK)" width="420">
+  </a>
+</p>
 
-- Plays in the background, with controls on the lock screen and in notifications
-- Shows the song, artist and album art as they play
-- Sleep timer
-- Free, no account, no ads
+<p align="center">
+  <a href="https://github.com/radiosonomania/sonomania-radio/releases/latest"><img alt="Latest version" src="https://img.shields.io/github/v/release/radiosonomania/sonomania-radio?label=version&color=E8333C&style=flat-square"></a>
+  <img alt="Android 7.0+" src="https://img.shields.io/badge/Android-7.0%2B-3DDC84?style=flat-square&logo=android&logoColor=white">
+  <img alt="Free" src="https://img.shields.io/badge/price-free-1A1B20?style=flat-square">
+</p>
+
+<p align="center">
+  <img src="assets/screenshots.png" alt="App screenshots: playing live, sleep timer, ready to play" width="100%">
+</p>
+
+## Features
+
+| | |
+|---|---|
+| 📻 **Live 24/7** | Tap play and you're listening to Sonomania Radio, live. |
+| 🔒 **Plays in the background** | Keep listening with the screen off or while using other apps. Control it from your lock screen, notifications or headphones. |
+| 💿 **Now playing** | See the song, artist and album art, spinning on a vinyl record. |
+| 🎚️ **VU meter** | A hi-fi LED meter that dances with the music. |
+| 🌙 **Sleep timer** | Fall asleep to the radio. It stops by itself after 15 to 120 minutes. |
+| 📤 **Share** | Send the station to friends in one tap. |
+| ✅ **No sign-up, no ads** | Just open it and press play. |
 
 ## Download
 
 ### Android
 
-**[⬇ Download Sonomania Radio for Android (APK)](https://github.com/radiosonomania/sonomania-radio/releases/latest/download/sonomania-radio.apk)**
+<a href="https://github.com/radiosonomania/sonomania-radio/releases/latest/download/sonomania-radio.apk">
+  <img src="assets/download-android.png" alt="Download for Android (APK)" width="320">
+</a>
 
-How to install:
+**How to install**
 
-1. Open the link above on your Android phone and download the file.
-2. Open the downloaded `sonomania-radio.apk`.
-3. If asked, allow your browser or Files app to **install unknown apps**.
-4. Tap **Install**, then open **Sonomania Radio** and press play.
+1. On your Android phone, tap the **Download for Android** button above.
+2. Open the downloaded file **`sonomania-radio.apk`**.
+3. If your phone asks, allow your browser or Files app to **install unknown apps**.
+4. Tap **Install**, then open **Sonomania Radio** and press ▶.
 
-Requires Android 7.0 or newer. To update, download and install the latest version over the old one.
+> Works on Android 7.0 and newer. To update, download and install the newest version over the old one. Your phone keeps the app, nothing to uninstall.
 
 ### iPhone
 
-Coming soon to the App Store.
+🍏 Coming soon to the App Store.
 
 ## Listen on the web
 
-https://sonomaniaradio.online/public/sonomania_radio
+No phone? Listen in your browser at **[sonomaniaradio.online](https://sonomaniaradio.online/public/sonomania_radio)**.
 
-## All versions
+---
 
-See [Releases](https://github.com/radiosonomania/sonomania-radio/releases) for release notes and older versions.
+<p align="center">
+  <sub>All versions and release notes: <a href="https://github.com/radiosonomania/sonomania-radio/releases">Releases</a></sub>
+</p>
