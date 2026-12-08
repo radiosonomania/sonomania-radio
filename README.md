@@ -20,7 +20,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/screenshots-v1.2.png" alt="App screenshots: playing live, sleep timer, ready to play" width="100%">
+  <img src="assets/screenshots-v1.3.png" alt="App screenshots: playing live, sleep timer, ready to play" width="100%">
 </p>
 
 ## Features
@@ -30,7 +30,7 @@
 | 📻 **Live 24/7** | Tap play and you're listening to Sonomania Radio, live. |
 | 🔒 **Plays in the background** | Keep listening with the screen off or while using other apps. Control it from your lock screen, notifications or headphones. |
 | 💿 **Now playing** | See the song, artist and album art, spinning on a vinyl record. |
-| 🎚️ **VU meter** | A hi-fi LED meter that dances with the music. |
+| 🎚️ **VU meters** | Classic analogue VU meters with needles that swing with the music. |
 | 🌙 **Sleep timer** | Fall asleep to the radio. It stops by itself after 15 to 120 minutes. |
 | 📤 **Share** | Send the station to friends in one tap. |
 | ✅ **No sign-up, no ads** | Just open it and press play. |
